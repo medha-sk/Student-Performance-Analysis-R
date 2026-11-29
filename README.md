@@ -48,4 +48,4 @@ Student-Performance-Analysis-R/
 This project uses only 20 sample records. Attendance is binary, and the regression model estimates the difference in average grades between the two attendance categories. The analysis does not establish that attendance causes a change in grades.
 
 ## Author
-Add your name and GitHub profile here.
+[Add your name and GitHub profile here.](https://github.com/medha-sk)
